@@ -1,1 +1,1 @@
-Welcome to the Manifest wiki!
+Welcome to the Manifest wiki! This contains information primarily geared toward student researchers and academic collaborators for the Manifest project, including a getting started guide, potential project ideas, and so on.
