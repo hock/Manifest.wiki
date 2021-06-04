@@ -87,3 +87,9 @@ Test it out by running the grunt command in your html development directory:
 		
 If it worked, you should be able to see Manifest running at http://localhost/Manifest/dist/ (or whatever url you configured). You need to run grunt to see changes to many of the files, but it might be more convenient to just run ```grunt watch``` which will watch the files for any changes and automatically process them.
 
+## Additional Information
+
+It might be helpful to read some additional resources and install some additional things.
+
+* You can install jsdoc to generate html documentation from our code comments (```npm install -g jsdoc```)
+
