@@ -1,5 +1,5 @@
 
-## Install some software
+## Install Basic Tools
 
 You'll need a way to install software. IF you are using a mac, this guide encourages the use of homebrew to install software on a mac. If you are using linux (like, say, Ubuntu--or you'd like to setup Ubuntu in a virtual machine on Windows, you can generally find equivalent apt-get packages instead of homebrew ones). If you'd like to use Windows, you will generally have to install these packages seperately. You can install homebrew by running the following command on the commandline:
 
@@ -9,7 +9,7 @@ You'll need a text editor. I suggest textmate (), but you will also want a comma
 
 	brew install nano	
 
-## Install Nginx web server
+## Install Nginx Web Server
 
 Use brew to install the nginx with command: (alternatively: follow the instructions at https://www.nginx.com/resources/wiki/start/topics/tutorials/gettingstarted/)
 
@@ -41,7 +41,7 @@ You probably want to edit this file, at the very least to edit the root director
 	
 Where ```<user>``` is your user name.
 
-## Install Git and checkout Manifest
+## Install Git and Checkout Manifest
 
 You need to install the git version control software (you may also want to install the Github desktop app: https://desktop.github.com). Git works by allowing you to clone a remote repository on your local computer, and then version locally (by committing changes as you go). When you're ready, you can also send those changes back to the Manifest repository. Start off by installing git with:
 
