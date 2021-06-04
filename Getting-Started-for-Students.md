@@ -1,5 +1,5 @@
 
-##Install some software
+## Install some software
 
 You'll need a way to install software. IF you are using a mac, this guide encourages the use of homebrew to install software on a mac. If you are using linux (like, say, Ubuntu--or you'd like to setup Ubuntu in a virtual machine on Windows, you can generally find equivalent apt-get packages instead of homebrew ones). If you'd like to use Windows, you will generally have to install these packages seperately. You can install homebrew by running the following command on the commandline:
 
@@ -9,7 +9,7 @@ You'll need a text editor. I suggest textmate (), but you will also want a comma
 
 	brew install nano	
 
-##Install Nginx web server
+## Install Nginx web server
 
 Use brew to install the nginx with command: (alternatively: follow the instructions at https://www.nginx.com/resources/wiki/start/topics/tutorials/gettingstarted/)
 
@@ -21,7 +21,7 @@ After install run:
 
 And you should see a successful installation at http://localhost:8080
 
-##Configure Nginx
+## Configure Nginx
 
 By default homebrew will setup nginx with its ```nginx.conf``` file at ```/usr/local/etc/nginx/nginx.conf```. If that's the case, you can open it with something like:
 
@@ -41,7 +41,7 @@ You probably want to edit this file, at the very least to edit the root director
 	
 Where ```<user>``` is your user name.
 
-##Install Git and checkout Manifest
+## Install Git and checkout Manifest
 
 You need to install the git version control software (you may also want to install the Github desktop app: https://desktop.github.com). Git works by allowing you to clone a remote repository on your local computer, and then version locally (by committing changes as you go). When you're ready, you can also send those changes back to the Manifest repository. Start off by installing git with:
 
@@ -61,7 +61,7 @@ From here (within your repo directory) you can do things like:
 
 Really, github desktop makes this process much simpler, but its always useful to understand the basic git workflow.
 	 
-##Install Node and Grunt
+## Install Node and Grunt
 
 Node is a javascript runtime, and grunt is a javascript task runner. We use grunt to process the files we work on so that we see them locally. First, install node (which will install npm--the node package manager):
 
@@ -81,7 +81,9 @@ You need to configure Manifest with a gruntfile to compile it. There is a sample
 	
 Test it out by running the grunt command in your html development directory:
 	
-		grunt
+	grunt
+
+## That's It!
 		
 If it worked, you should be able to see Manifest running at http://localhost/Manifest/dist/ (or whatever url you configured). You need to run grunt to see changes to many of the files, but it might be more convenient to just run ```grunt watch``` which will watch the files for any changes and automatically process them.
 
