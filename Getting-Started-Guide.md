@@ -41,8 +41,9 @@ You probably want to edit this file, at the very least to edit the root director
 		        add_header Access-Control-Allow-Origin *;		
 		    }
 		}
+
                 location /Manifest/dist/about/ {
-		    rewrite ^/Manifest/dist/about/$ /Manifest/dist/about.html;
+                    rewrite ^/Manifest/dist/about/$ /Manifest/dist/about.html;
 	        }
 	        location /Manifest/dist/data/ {
 		    rewrite ^/Manifest/dist/data/$ /Manifest/dist/data.html;
