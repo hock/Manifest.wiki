@@ -17,7 +17,7 @@ Use brew to install the nginx with command: (alternatively: follow the instructi
 
 After install run:
 
-	sudo nginx
+        nginx
 
 And you should see a successful installation at http://localhost:8080
 
@@ -34,9 +34,22 @@ You probably want to edit this file, at the very least to edit the root director
 		server_name  localhost;
 
 		location / {
-    		root   /Users/<user>/Documents/html;
-    		index  index.html index.htm;
+    		    root   /Users/<user>/Documents/html;
+    		    index  index.html index.htm;
+
+		    location ~* \.(json)$ {
+		        add_header Access-Control-Allow-Origin *;		
+		    }
 		}
+                location /Manifest/dist/about/ {
+		    rewrite ^/Manifest/dist/about/$ /Manifest/dist/about.html;
+	        }
+	        location /Manifest/dist/data/ {
+		    rewrite ^/Manifest/dist/data/$ /Manifest/dist/data.html;
+	        }
+	        location /Manifest/dist/edit/ {
+		    rewrite ^/Manifest/dist/edit/$ /Manifest/dist/edit.html;
+	        }
 	}
 	
 Where ```<user>``` is your user name.
