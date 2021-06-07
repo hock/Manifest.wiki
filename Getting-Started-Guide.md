@@ -30,27 +30,27 @@ By default homebrew will setup nginx with its ```nginx.conf``` file at ```/usr/l
 You probably want to edit this file, at the very least to edit the root directory to somewhere in your user directory. For example:
 
 	server {
-		listen       80;
-		server_name  localhost;
+            listen       80;
+            server_name  localhost;
 
-		location / {
-    		    root   /Users/<user>/Documents/html;
-    		    index  index.html index.htm;
+            location / {
+                root   /Users/<user>/Documents/html;
+                index  index.html index.htm;
 
-		    location ~* \.(json)$ {
-		        add_header Access-Control-Allow-Origin *;		
-		    }
-		}
+                location ~* \.(json)$ {
+                    add_header Access-Control-Allow-Origin *;		
+                }
+            }
 
-                location /Manifest/dist/about/ {
-                    rewrite ^/Manifest/dist/about/$ /Manifest/dist/about.html;
-	        }
-	        location /Manifest/dist/data/ {
-		    rewrite ^/Manifest/dist/data/$ /Manifest/dist/data.html;
-	        }
-	        location /Manifest/dist/edit/ {
-		    rewrite ^/Manifest/dist/edit/$ /Manifest/dist/edit.html;
-	        }
+            location /Manifest/dist/about/ {
+                rewrite ^/Manifest/dist/about/$ /Manifest/dist/about.html;
+            }
+            location /Manifest/dist/data/ {
+                rewrite ^/Manifest/dist/data/$ /Manifest/dist/data.html;
+            }
+            location /Manifest/dist/edit/ {
+                rewrite ^/Manifest/dist/edit/$ /Manifest/dist/edit.html;
+            }
 	}
 	
 Where ```<user>``` is your user name.
