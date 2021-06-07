@@ -17,7 +17,7 @@ Use brew to install the nginx with command: (alternatively: follow the instructi
 
 After install run:
 
-        nginx
+    nginx
 
 And you should see a successful installation at http://localhost:8080
 
