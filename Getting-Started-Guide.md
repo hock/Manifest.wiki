@@ -5,7 +5,7 @@ You'll need a way to install software. IF you are using a mac, this guide encour
 
 	/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-You'll need a text editor. I really like textmate (https://macromates.com), but you will also want a commandline editor like vim/emacs/nano. You can install nano using homebrew like so:
+You'll need a text editor and a terminal. I really like textmate (https://macromates.com) and while you can use the built in terminal.app, iterm2 is also great (https://iterm2.com), but you will also want a commandline editor like vim/emacs/nano. You can install nano using homebrew like so:
 
 	brew install nano	
 
