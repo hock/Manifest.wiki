@@ -1,4 +1,4 @@
-URL Fragment Identifiers
+## URL Fragment Identifiers
 Manifest loads a few sample maps by default. To see other maps, you can load a local json file in the manifest format, or you can pass it a reference to a different kind of resource.
 
 For example:
