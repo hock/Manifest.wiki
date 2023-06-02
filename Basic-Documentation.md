@@ -3,6 +3,6 @@ Manifest loads a few sample maps by default. To see other maps, you can load a l
 
 For example:
 
-`#manifest` [`https://manifest.supplystudies.com/#manifest``-``url`] - loads a manifest json file, it expects a relative or full url after the dash
+`#manifest` `https://manifest.supplystudies.com/#manifest-` [`url`] - loads a manifest json file, it expects a relative or full url after the dash
 * https://manifest.supplystudies.com/#manifest-json/samples/amazon.json
 * https://manifest.supplystudies.com/#manifest-https://manifest.supplystudies.com/json/samples/amazon.json
