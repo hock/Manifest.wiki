@@ -2,7 +2,7 @@ URL Fragment Identifiers
 Manifest loads a few sample maps by default. To see other maps, you can load a local json file in the manifest format, or you can pass it a reference to a different kind of resource.
 
 For example:
-`#manifest`: https://manifest.supplystudies.com/#manifest-`url` - loads a manifest json file, it expects a relative or full url after a dash
+`#manifest`: `https://manifest.supplystudies.com/#manifest` `-` `url` - loads a manifest json file, it expects a relative or full url after a dash
 
 https://manifest.supplystudies.com/#manifest-json/samples/amazon.json
 https://manifest.supplystudies.com/#manifest-https://manifest.supplystudies.com/json/samples/amazon.json
