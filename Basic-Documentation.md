@@ -6,3 +6,6 @@ For example:
 `#manifest` - `https://manifest.supplystudies.com/#manifest-` [`URL`] - Loads a Manifest JSON file, it expects a relative or full URL after the dash.
 * https://manifest.supplystudies.com/#manifest-json/samples/amazon.json
 * https://manifest.supplystudies.com/#manifest-https://manifest.supplystudies.com/json/samples/amazon.json
+
+`#smap` - `https://manifest.supplystudies.com/#smap-` [`INDEX`] - Loads a legacy sourcemap, it expects an index number drawn from the [archived sourcemap repository](https://github.com/hock/smapdata).
+* https://manifest.supplystudies.com/#smap-5333
