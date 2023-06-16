@@ -19,12 +19,17 @@ Manifest loads a few sample maps by default. To see other maps, you can load a l
 
 ##URL Parameters
 `map` - [`google,dark,light,terrain,sattelite`] - `https://manifest.supplystudies.com/?map=satellite` - The default tileset to load with a map, the default is google map tiles.
+
 `visualization` - [`map,forcegraph,flow,chord,listview,textview`] - `https://manifest.supplystudies.com/?visualization=forcegraph` - The default visualization to show when Manifest is loaded, the default is to load a map visualization.
+
 `view` - [`interest,center`] - `https://manifest.supplystudies.com/?view=center&position=51.509865,-0.118092&zoom=15` - The centering function to apply to the map. The default is `interest` which attempts to center and set the map bounds at a reasonable focal point automatically. If `center` is passed, you can also pass options for `position`, as a comma-separated set of latitude and longitude coordinates and zoom, as a range between 3 and 18, to set the initial view to precise coordinates. 
+
 `color` - [`color1,color2,color3`] - `https://manifest.supplystudies.com/?color=000000,999999,999999` Forced colors for the map. By default, each supply chain will load with a randomly assigned color or the colors specified by its Manifest JSON document. This option overrides those settings and forces all loaded supply chains to the passed hexadecimal color values.
 
 Manifest also supports a number of boolean parameters that can be passed to enable certain behaviors. For example:
 
 `simpleLines` - `https://manifest.supplystudies.com/?simpleLines` - This options reduces the complexity of line drawing, producing less smooth but more efficient rendering for maps with a very large number of connections.
+
 `hoverHighlight` - `https://manifest.supplystudies.com/?hoverHighlight` - This options highlights points and their direct connection lines on mouse over, producing an interaction that can be visually overwhelming but useful for maps with a very large number of points.
+
 `storyMap` - `https://manifest.supplystudies.com/?storyMap` - This changes the stylesheet for Manifest to display in a linear, "storymap" like way.
