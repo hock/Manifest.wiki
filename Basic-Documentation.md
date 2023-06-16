@@ -17,7 +17,7 @@ Manifest loads a few sample maps by default. To see other maps, you can load a l
 * https://manifest.supplystudies.com/#smap-5333
 
 
-##URL Parameters
+## URL Parameters
 `map` - [`google,dark,light,terrain,sattelite`] - `https://manifest.supplystudies.com/?map=satellite` - The default tileset to load with a map, the default is google map tiles.
 
 `visualization` - [`map,forcegraph,flow,chord,listview,textview`] - `https://manifest.supplystudies.com/?visualization=forcegraph` - The default visualization to show when Manifest is loaded, the default is to load a map visualization.
