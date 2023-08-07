@@ -1,11 +1,16 @@
 # Introduction
-Manifest is not only a visualization platform, it is a document format for describing supply chains, trade networks, and other logistical structures. Manifest documents are JSON files that correspond to the Manifest Schema (https://github.com/hock/Manifest/tree/master/src/lib/json/schema). 
+Manifest is not only a visualization platform, it is a document format for describing supply chains, trade networks, and other logistical structures. Manifest documents are JSON files that correspond to the Manifest Schema:  
+* (https://github.com/hock/Manifest/tree/master/src/lib/json/schema). 
 
 # Google Sheets Template
 
 While valid Manifest documents can be generated in a variety of ways, one of the most popular and convenient ways to create a Manifest document is through a spreadsheet-like interface such as the one offered by Google Sheets. While they may not be desirable for sensitive documents, Google Sheets are not only stored remotely, they can be shared across multiple users and passed directly to the Manifest visualization to be rendered on demand.
 
-We provide a template for Google Sheets that can be used to create documents (https://docs.google.com/spreadsheets/d/1-MV6VSxuafS7h7_QkRbHXSjOyu07vzmnyGsAS21MLTo/). You are also welcome to view a sample Google Sheet (https://docs.google.com/spreadsheets/d/1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE/edit#gid=2023154986). Google Sheet documents can be loaded into Manifest by passing the ID like so: https://manifest.supplystudies.com/#gsheet-1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE
+We provide a template for Google Sheets that can be used to create documents. You are also welcome to view a sample Google Sheet document. 
+
+* Template: (https://docs.google.com/spreadsheets/d/1-MV6VSxuafS7h7_QkRbHXSjOyu07vzmnyGsAS21MLTo/)
+* Sample: (https://docs.google.com/spreadsheets/d/1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE/edit#gid=2023154986)
+* Manifest: https://manifest.supplystudies.com/#gsheet-1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE
 
 ## Overview Tab
 
