@@ -24,9 +24,9 @@ Name | Description | Additional Notes
 
 `Name` - The name column is the name for your Manifest document, this is usually the name of an object (iPhone 14 Manifest, for example.)
 
-`Description`  - The description column provides a space for an overall description of your Manifest document, which will appear at the top of the Manifest. You can include markdown formatting like _italics_, and links like https://supplystudies.com etc.) in the description.
+`Description`  - The description column provides a space for an overall description of your Manifest document, which will appear at the top of the Manifest. You can include [markdown](https://www.markdownguide.org/getting-started/) formatting like _italics_, and links like https://supplystudies.com etc.) in the description.
 
-`Additional Notes` - The additional notes column provides a space to keep any additional notes that don't really belong in the main description. This is kept as part of your Manifest document, but not displayed in a prominent way in any Manifest visualizations. You can use markdown formatting like `_italics_` and urls like https://supplystudies.com will be automatically linked.
+`Additional Notes` - The additional notes column provides a space to keep any additional notes that don't really belong in the main description. This is kept as part of your Manifest document, but not displayed in a prominent way in any Manifest visualizations. You can use [markdown](https://www.markdownguide.org/getting-started/) formatting like `_italics_` and urls like https://supplystudies.com will be automatically linked.
 
 ## List Tab
 
@@ -42,7 +42,7 @@ Index | Name | Description | Category | Images | Location | Geocode | Destinatio
 
 `Name` - The name to associate with the given node, usually a part, supplier, or site. For example: Lithium Battery, Foxconn, Shenzhen Assembly Facility.
 
-`Description` - The main content for the node, this is the textual description of what this node is written in as much detail as is reasonable. It can include with markdown-style formatting like `_italics_`.
+`Description` - The main content for the node, this is the textual description of what this node is written in as much detail as is reasonable. It can include [markdown](https://www.markdownguide.org/getting-started/) formatting like `_italics_`.
 
 `Category` - The category column represents categories, keywords, or tags associated with each given node. Generally speaking, categories allow you to define qualitative variables associated with a given node--traits or conditions that apply to them, but which cannot be otherwise quantified. For example, you might tag any node associated with "upstream" companies providing components or materials to a Manifest for a product as #supplier. All categories must be prefixed with a hash (#). A node can have multiple categories, and each category should be separated with a comma (,) and no additional spaces, for example: `#supplier,#factory,#upstream`. While one could add whatever categories one might like, since one of the primary uses for categories in Manifest is to filter and show all nodes matching a given category, it usually makes sense to ensure that categories are standardized across nodes and applicable to more than one node.
 
@@ -58,4 +58,4 @@ Index | Name | Description | Category | Images | Location | Geocode | Destinatio
 
 `Sources` - We strongly encourage every node to have sourcing / reference information associated with it. This ensures that people looking at a Manifest document understand where the information concerning this node comes from. Generally speaking, sources are urls. Multiple sources may be included. For example, perhaps the details for a node representing a supplier comes from one source, but some of the measures for that source (financial details, output measures, etc.) come from another. Multiple sources are urls separated by commas (,). For example: `http://test.com/source1.html,http://test.com/source2.html`
 
-`AdditionalNotes` - The additional notes column provides a space to keep any additional notes that don't really belong in the main node description. This is kept as part of your Manifest document, but not displayed in a prominent way in any Manifest visualizations. You can use markdown formatting like `_italics_` and urls like https://supplystudies.com will be automatically linked.
+`AdditionalNotes` - The additional notes column provides a space to keep any additional notes that don't really belong in the main node description. This is kept as part of your Manifest document, but not displayed in a prominent way in any Manifest visualizations. You can use [markdown](https://www.markdownguide.org/getting-started/) formatting like `_italics_` and urls like https://supplystudies.com will be automatically linked.
