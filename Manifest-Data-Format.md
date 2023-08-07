@@ -4,7 +4,7 @@
 
 ## Overview Tab
 
-#### A Sample Overview:
+#### Sample Overview
 
 <google-sheets-html-origin style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
 
@@ -22,7 +22,7 @@ Name | Description | Additional Notes
 
 The rows in list tab represent the nodes that make up the Manifest document. Generally speaking, these are usually things like a part, supplier, or site (for example, parts like batteries, screens, and cases, companies like Apple, Foxconn, or Samsung, named facilities like factories, distribution hubs, or retail stores, etc.). However, they could represent any meaningful, discrete entity associated with the Manifest, even more abstract things like specific people, events, and ideas. Some Manifest documents might collapse many entities into a single row (for example, an entire row labeled "Retail Stores"). Others might list a few example nodes from a larger set ("Sample North American Factory, Sample Asian Factory, etc.). Generally speaking, we believe that being as specific as possible is usually to the benefit of the Manifest document, even if it produces a lot of repetitious content-listing ALL of the distribution hubs in a supply chain, for example.) For more information about how to organize a Manifest document, see best practices HERE. 
 
-#### A Sample Row:
+#### Sample Row
 
 Index | Name | Description | Category | Images | Location | Geocode | DestinationIndex | Measure | Sources | AdditionalNotes
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
