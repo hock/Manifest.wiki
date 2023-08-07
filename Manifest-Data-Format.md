@@ -1,6 +1,6 @@
 # Introduction
 Manifest is not only a visualization platform, it is a document format for describing supply chains, trade networks, and other logistical structures. Manifest documents are JSON files that correspond to the Manifest Schema:  
-* (https://github.com/hock/Manifest/tree/master/src/lib/json/schema). 
+* https://github.com/hock/Manifest/tree/master/src/lib/json/schema 
 
 # Google Sheets Template
 
@@ -8,8 +8,8 @@ While valid Manifest documents can be generated in a variety of ways, one of the
 
 We provide a template for Google Sheets that can be used to create documents. You are also welcome to view a sample Google Sheet document. 
 
-* Template: (https://docs.google.com/spreadsheets/d/1-MV6VSxuafS7h7_QkRbHXSjOyu07vzmnyGsAS21MLTo/)
-* Sample: (https://docs.google.com/spreadsheets/d/1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE/edit#gid=2023154986)
+* Template: https://docs.google.com/spreadsheets/d/1-MV6VSxuafS7h7_QkRbHXSjOyu07vzmnyGsAS21MLTo/
+* Sample: https://docs.google.com/spreadsheets/d/1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE/
 * Manifest: https://manifest.supplystudies.com/#gsheet-1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE
 
 ## Overview Tab
