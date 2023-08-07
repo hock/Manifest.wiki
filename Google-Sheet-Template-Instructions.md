@@ -1,6 +1,15 @@
 # Introduction
 
 # Overview Tab
+
+A Sample Overview:
+
+<google-sheets-html-origin style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
+
+Name | Description | Additional Notes 
+-- | -- | -- 
+2022 Tesla Model Y | The Tesla Model Y is an all-electric vehicle manufactured by Tesla, Inc. It was first unveiled in March 2019, and its production began in January 2020 at the Fremont Factory. The Model Y was the fifth car produced by the company and is based on the Model 3 sedan which they share seventy-five percent of the same parts. In terms of performance and pricing Model Y falls between the model X and model 3. The vehicle has autopilot features and full-self driving. According to reports, the Model Y is one of the best-selling cars worldwide with 759,000 cars being sold last year. Tesla is continously shifting their headquarters, manufacturers and suppliers, therefore, this sheet contains supply chain information that is releveant to the US 2022 model Y. | There are two model Y vehicles: the model Y long-range and Model Y performance. Both use AWD motors but are different in their range, speed and acceleration. 
+
 `Name` - The name column is the name for your Manifest document, this is usually the name of an object (iPhone 14 Manifest, for example.)
 
 `Description`  - The description column provides a space for an overall description of your Manifest document, which will appear at the top of the Manifest. You can include markdown formatting like _italics_, and links like https://supplystudies.com etc.) in the description.
