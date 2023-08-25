@@ -1,7 +1,8 @@
 The Manifest Wiki provides documentation for using Manifest, an investigative toolkit intended for researchers, journalists, students, and scholars interested in visualizing, analyzing, and documenting supply chains, production lines, and trade networks.
 
 * Manifest Usage Guide: 
-* Manifest Data Format:
+* [Advanced Usage Documentation](https://github.com/hock/Manifest/wiki/Advanced-Usage-Documentation):  
+* [Manifest Data Format](https://github.com/hock/Manifest/wiki/Manifest-Data-Format): 
 
 There is also information for developers (collaborators, students, practitioners) interesting in contributing to the Manifest project, including:
 
