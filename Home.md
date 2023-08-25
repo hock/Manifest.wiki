@@ -1,6 +1,9 @@
-Welcome to the Manifest wiki! This contains information primarily geared toward student researchers and academic collaborators for the Manifest project, including:
+The Manifest Wiki provides documentation for using Manifest, an investigative toolkit intended for researchers, journalists, students, and scholars interested in visualizing, analyzing, and documenting supply chains, production lines, and trade networks.
+
+* Manifest Usage Guide: 
+* Manifest Data Format:
+
+There is also information for developers (collaborators, students, practitioners) interesting in contributing to the Manifest project, including:
 
 * A basic [getting started guide](https://github.com/hock/Manifest/wiki/Getting-Started-Guide) for students and collaborators.
 * Some potential [project ideas for contributors](https://github.com/hock/Manifest/wiki/Project-Ideas-for-Contributors).
-
-And more!
