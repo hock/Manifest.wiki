@@ -7,9 +7,9 @@ For many investigators, the idea of documenting the complete supply chain of a p
 Manifest is _not_ a supply chain management platform, and its users are not necessarily supply chain managers. Still, it might be useful to know some brief terms that are used in and around industry (and which we sometimes use in Manifest's documentation)
 
 * Tiers - Most supply chains are imagined as a series of tiers, based on a company's closeness to the final product or to the client they are working with. The first tier (Tier 1) is the top of the supply chain--it is the final product (or at least the final product that company delivers). Tier 1 suppliers are those companies that are direct suppliers of the final product, Tier 2 suppliers are those companies' suppliers or subcontractors, and Tier 3 are _those_ companies' suppliers or subcontractors, and so on down to tier 4 and more--however many steps exist between the final product and its raw materials. A company selling a cotton T-shirt would describe the companies producing T-shirts for them as Tier 1 suppliers, the cotton mills supplying the Tier 1 companies would be Tier 2 suppliers, and the farms growing cotton to be sent to the mills might be Tier 3, and so on.
+* Upstream and Downstream - Related to the idea of supplier tiers is the idea of upstream and downstream. If you imagine the supply chain _as_ a a chain, you could talk about the direction of movement within that chain from raw materials to finished goods and consumer purchased. Upstream refers to movement toward the raw materials of the supply chain, and downstream refers to movement toward retail and consumption. 
 
-Within a supply chain, there are multiple tiers of suppliers, based on an organization’s closeness to the client organization or the final product. H
-
+### Planning a Manifest
 We think that Manifest is better suited to telling -partial- supply chain stories, creators interested in documenting full supply chains look might begin by scoping the number of tiers they will follow, and then meticulously document a product's parts, the suppliers responsible for those parts, and the down through the successive subassemblies (and ultimately raw materials) that make up the chain.
 
 Making your Manifest notes:
