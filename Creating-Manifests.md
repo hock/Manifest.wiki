@@ -1,1 +1,36 @@
-...
+Manifest is a is an investigative toolkit intended for anyone interested in visualizing, analyzing, and documenting supply chains, production lines, and trade networks. If you want to jump directly to creating Manifest documents, see: 
+
+### Mapping the Supply Chain
+For many investigators, the idea of documenting the complete supply chain of a product or a comprehensive examination of a trade network represents an ideal. It is, unfortunately, a largely unatainable one. Supply chains are not only complex--enrolling hundreds of sites and thousands, if not tens of thousands, of people--they are in a constant state of flux. Parts are revised, suppliers come and ago, workers are moved from one station to the next. The idea of a "supply chain" is misleading. These are supply _networks_. Each node might connect to multiple pathways, making it difficult--if not impossible--to establish which company may have manufactured a particular part, or which distributor delivered it to the next factory. Indeed, same product is often made at by factories, in entirely different places--with both material differences in their constitution and wide-ranging variability in their impacts. But let's imagine you ignored all of these challenges, how would you go about finding the whole story of the supply chain? Even the companies that make these products and the carriers who move them might only know the first tier of the supply chain (their immediate suppliers) and the list of the fulfillment centers and distribution hubs that they do business with. In rare occasions they might know the second tier (their suppliers' suppliers, the hubs connected to their hubs), but what about the third, or the fourth? The reality is that most companies don't fully understand their supply chain. Few logistics providers have the entire scope of the operation. In large part, this is by design. Supply chains work by abstracting out these details, replacing knowledge of real people and places with partial interfaces designed to sort them only by standard and price.
+
+### Supply Chain Terminology
+Tiers - 
+We think that Manifest is better suited to telling -partial- supply chain stories, creators interested in documenting full supply chains look might begin by scoping the number of tiers they will follow, and then meticulously document a product's parts, the suppliers responsible for those parts, and the down through the successive subassemblies (and ultimately raw materials) that make up the chain.
+
+Making your Manifest notes:
+What is the goal of your Manifest:
+What is the scope of your Manifest
+
+Still, the idea of having a complete representation of a supply chain or trade network remains. While
+
+Complete Manifest - In all but a few circumstances, a "complete" Manifest is largely an aspirational goal. Even for the most powerful companies on the planet, it is rarely possible to produce an accurate accounting of their supply chains. The supply chain is an object of _unknowing_, a tool of abstraction. Its entire purpose it to shield each successive tier from the complex exchanges required to complete one part or to conduct one process. Supply chains shift and churn constantly. Companies come and go, designs change in subtle, rippling ways, as the people who mine, assemble, or ship them come off the line, climb out of the mines, or turn off their trucks for the night. It is often the case that 
+
+Partial Manifests - Most Manifests are partial, and Manifest is designed as a platform for telling partial supply chain stories. 
+
+General/Sector Manifest
+
+Facilities/Infrastructure Manifest - Maps of warehouses, factories, etc.
+
+Supplier Manifest - It has become increasingly common for companies to provide a glimpse into their supply chains. In addition to labor and environmental reports, this can include more detailed lists of their suppliers. Creating a manifest based on these listings can be valuable--it can provide, for example, a detailed representation of the various geographies, countries, cultures, etc. enrolled in that companies operations. It can also be problematic. These supplier reports are almost always partial, and they are rarely broken down by particular products. For companies with limited or specialized offerings, this could be a partial analogue for the supply chain of a particular product, but this is unlikely to be the case for companies with a large and diverse range of products. 
+
+Commodity/Production Distribution Manifest - i.e. Uranium map, Algae map
+
+Component/Constitution Manifests - Sometime just knowing what materials, sites, or people make up a particular product or part can be a valuable exercise. So too, can the general material demands of a product category (the "typical" materials used to make a car, a tablet, or a phone, for example). An Ingredients List Manifest, like the [Typical Laptop Computer](), provides readers with an understanding of what is inside a product and where it comes from, without necessarily detailing all of the steps required to document the complete supply chain. Sometimes useful (if general) measures, such as carbon footprint, water usage, and so on, can also be included, and this can be particularly useful to communicating the expected impact of a particular consumer choice, even for a general product category. Sometimes similar to a **General/Sector Manifest**, these are usually more specific because they focused on a specific product or product category
+
+	Upstream/Downstream Manifests - One kind of partial Manifest might look at one end (or both ends) of a product or product category, either raw materials (the bottom--upstream--of the supply chain) or top-level manufacture, final assembly, and retail (the top--downstream--of the supply chain). This is often because it is the middle of the supply chain--the countless companies providing the various parts, engaging in various manufacturing processes, etc.--that are less well known and more difficult to pin down. Information about the top of the supply chain may be available in great detail, with the downstream operations of companies like Apple, Amazon, or Nike, comparitively well documented. Information on the very bottom may also be readily available--though it is usually general, rather than specific. While it is possible know that a particular product requires certain metals, for example, one may not know which particular mine (or even which country). Many Manifests, then, may identify only **potential** upstream sources based on general trends, production totals, import/export statistics, and similar indicators.
+
+	Hybrid/Synthetic Manifests - Sometimes there can be value in creating a Manifest that incorporates
+
+Typical Laptop Computer - This is a Manifest based on Dylan Tweney's 2007 PC Magazine article "What's Inside Your Laptop?". It isn't a comprehensive examination of a specific laptop, but of a general product category (though it is based, on part, on a particular Dell laptop). In addition to being a **General/Caegory Manifest**, it is also an example of a **Component/Constitution Manifest.** These are documents which compile the list of materials, sites, or people who constitute a particular part or product.
+
+
