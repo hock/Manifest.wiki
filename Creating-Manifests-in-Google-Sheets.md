@@ -8,7 +8,9 @@ We provide a template for Google Sheets that can be used to create documents. Yo
 * Manifest Template with Demo Content (Tesla Model Y 2022): https://bit.ly/manifest-template-demo
 * Template with Demo Content Loaded on Manifest: https://manifest.supplystudies.com/dev/#gsheet-1oufmRw_TM9LUjM8p0V7stPvePWnkBxRZDc02aFvjSLc
 
-## Overview Tab
+The Manifest Template for Google Sheets is divided into tabs of multiple sheets, each described below.
+
+## Overview Sheet
 
 #### Sample Overview
 
@@ -23,7 +25,7 @@ Name | Description | Additional Notes
 
 `Additional Notes` - The additional notes column provides a space to keep any additional notes that don't really belong in the main description. This is kept as part of your Manifest document, but not displayed in a prominent way in any Manifest visualizations. You can use [markdown](https://www.markdownguide.org/getting-started/) formatting like `_italics_` and urls like https://supplystudies.com will be automatically linked.
 
-## List Tab
+## Node List Sheet
 
 The rows in list tab represent the nodes that make up the Manifest document. Generally speaking, these are usually things like a part, supplier, or site (for example, parts like batteries, screens, and cases, companies like Apple, Foxconn, or Samsung, named facilities like factories, distribution hubs, or retail stores, etc.). However, they could represent any meaningful, discrete entity associated with the Manifest, even more abstract things like specific people, events, and ideas. Some Manifest documents might collapse many entities into a single row (for example, an entire row labeled "Retail Stores"). Others might list a few example nodes from a larger set ("Sample North American Factory, Sample Asian Factory, etc.). Generally speaking, we believe that being as specific as possible is usually to the benefit of the Manifest document, even if it produces a lot of repetitious content-listing ALL of the distribution hubs in a supply chain, for example.) For more information about how to organize a Manifest document, see best practices HERE. 
 
