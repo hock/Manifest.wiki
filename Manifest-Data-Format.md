@@ -8,7 +8,7 @@ While valid Manifest documents can be generated in a variety of ways, one of the
 
 We provide a template for Google Sheets that can be used to create documents. You are also welcome to view a sample Google Sheet document. 
 
-* Template: https://docs.google.com/spreadsheets/d/1-MV6VSxuafS7h7_QkRbHXSjOyu07vzmnyGsAS21MLTo/
+* Template: https://bit.ly/manifest-template
 * Sample: https://docs.google.com/spreadsheets/d/1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE/
 * Manifest: https://manifest.supplystudies.com/#gsheet-1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE
 
