@@ -8,9 +8,9 @@ While valid Manifest documents can be generated in a variety of ways, one of the
 
 We provide a template for Google Sheets that can be used to create documents. You are also welcome to view a sample Google Sheet document. 
 
-* Template: https://bit.ly/manifest-template
-* Sample: https://docs.google.com/spreadsheets/d/1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE/
-* Manifest: https://manifest.supplystudies.com/#gsheet-1oIVlmQw2Q10Ml6ogKL2bkTmORl2I1DiyfKAzzUxwbgE
+* Manifest Template: https://bit.ly/manifest-template
+* Manifest Template with Demo Content (Tesla Model Y 2022): https://bit.ly/manifest-template-demo
+* Template with Demo Content Loaded on Manifest: https://manifest.supplystudies.com/#gsheet-1oufmRw_TM9LUjM8p0V7stPvePWnkBxRZDc02aFvjSLc
 
 ## Overview Tab
 
