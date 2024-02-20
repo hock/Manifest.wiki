@@ -1,5 +1,3 @@
-# Creating Manifests in Google Sheets
-
 While valid Manifest documents can be generated in a variety of ways, one of the most popular and convenient ways to create a Manifest document is through a spreadsheet-like interface such as the one offered by Google Sheets. While they may not be desirable for sensitive documents, Google Sheets are not only stored remotely, they can be shared across multiple users and passed directly to the Manifest visualization to be rendered on demand.
 
 We provide a template for Google Sheets that can be used to create documents. You are also welcome to view a sample Google Sheet document. 
