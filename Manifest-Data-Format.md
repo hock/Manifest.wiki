@@ -10,7 +10,7 @@ We provide a template for Google Sheets that can be used to create documents. Yo
 
 * Manifest Template: https://bit.ly/manifest-template
 * Manifest Template with Demo Content (Tesla Model Y 2022): https://bit.ly/manifest-template-demo
-* Template with Demo Content Loaded on Manifest: https://manifest.supplystudies.com/#gsheet-1oufmRw_TM9LUjM8p0V7stPvePWnkBxRZDc02aFvjSLc
+* Template with Demo Content Loaded on Manifest: https://manifest.supplystudies.com/dev/#gsheet-1oufmRw_TM9LUjM8p0V7stPvePWnkBxRZDc02aFvjSLc
 
 ## Overview Tab
 
