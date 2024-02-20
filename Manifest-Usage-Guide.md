@@ -1,3 +1,5 @@
+![](https://github.com/hock/Inventory/blob/114fafbe89dad09000db974d24ac20094deb66c4/ManifestWiki/Manifest-Interface.png)
+
 1. **Manifest Bar** - Clicking on this allows you to access links to the collection of Manifests, information on creating Manifests, and other useful pages. It also allows you to browse (and load) a collection of sample Manifests, and to load your own Manifest by pasting a URL or uploading a Manifest Document file.
 2. **Document Panel** - The document panel is the main information browser for Manifest Documents. Loaded documents appear here, along with all of their nodes, allowing you to scroll through them.
 3. **Document Header** - Clicking on the colored header at the top of a loaded Manifest selects that Manifest, scrolling to the top of the page, setting available visualizations to use that Manifest, and changing your browser's address bar to the url for that individual Manifest. 
