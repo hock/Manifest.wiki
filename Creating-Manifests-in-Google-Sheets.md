@@ -6,7 +6,7 @@ We provide a template for Google Sheets that can be used to create documents. Yo
 * Manifest Template with Demo Content (Tesla Model Y 2022): https://bit.ly/manifest-template-demo
 * Template with Demo Content Loaded on Manifest: https://manifest.supplystudies.com/dev/#gsheet-1oufmRw_TM9LUjM8p0V7stPvePWnkBxRZDc02aFvjSLc
 
-The Manifest Template for Google Sheets is divided into tabs of multiple sheets, each described below.
+The Manifest Template for Google Sheets is divided into tabbed subsheets, each described below.
 
 ## Overview Sheet
 
