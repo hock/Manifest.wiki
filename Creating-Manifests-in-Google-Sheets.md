@@ -1,8 +1,4 @@
-# Introduction
-Manifest is not only a visualization platform, it is a document format for describing supply chains, trade networks, and other logistical structures. Manifest documents are JSON files that correspond to the Manifest Schema:  
-* https://github.com/hock/Manifest/tree/master/src/lib/json/schema 
-
-# Google Sheets Template
+# Creating Manifests in Google Sheets
 
 While valid Manifest documents can be generated in a variety of ways, one of the most popular and convenient ways to create a Manifest document is through a spreadsheet-like interface such as the one offered by Google Sheets. While they may not be desirable for sensitive documents, Google Sheets are not only stored remotely, they can be shared across multiple users and passed directly to the Manifest visualization to be rendered on demand.
 
