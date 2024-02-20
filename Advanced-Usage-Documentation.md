@@ -1,6 +1,5 @@
-## Loading Manifests from the Browser Bar
+## Loading Manifests from the Address Bar
 Manifest loads a few sample maps by default. To see other maps, you can pass arguments as URL Fragment Identifiers. This allows you to load a local JSON file in the Manifest Document format, or pass it a reference to a different kind of resource.
-
 
 `#manifest` - `https://manifest.supplystudies.com/#manifest-` [`URL`] - Loads a Manifest JSON file, it expects a relative or full URL after the dash.
 * https://manifest.supplystudies.com/#manifest-json/samples/amazon.json
@@ -16,7 +15,9 @@ Manifest loads a few sample maps by default. To see other maps, you can pass arg
 * https://manifest.supplystudies.com/#smap-5333
 
 
-## URL Parameters
+## Customizing Manifest from the Address Bar
+In addition to loading Manifests from the address bar, you can also pass URL Parameters to customize the behavior of the application. While some of these features are also available in the user interface, some of them can only be accessed this way.
+
 `map` - [`default,sattelite,bw`] - The default tileset to load with a map, the default is a stylized openstreetmap tileset.
 * https://manifest.supplystudies.com/?map=satellite
 
