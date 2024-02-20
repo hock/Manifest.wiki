@@ -1,3 +1,4 @@
+## Manifest Interface Overview
 ![](https://github.com/hock/Inventory/blob/114fafbe89dad09000db974d24ac20094deb66c4/ManifestWiki/Manifest-Interface.png)
 
 1. **Manifest Bar** - Clicking on this allows you to access links to the collection of Manifests, information on creating Manifests, and other useful pages. It also allows you to browse (and load) a collection of sample Manifests, and to load your own Manifest by pasting a URL or uploading a Manifest Document file.
