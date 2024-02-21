@@ -16,4 +16,4 @@
 13. **Visualization Elements** - Each visualization has its own user interface elements. The map visualization, for example, shows popups on the nodes you select that include some of the information available in the Document Panel.
 
 ## Manifest Visualizations
-https://github.com/hock/Inventory/blob/3c50962fa7241ff6f4d60499c103e80b570fc972/ManifestWiki/Manifest-Viz.png
+![](https://github.com/hock/Inventory/blob/3c50962fa7241ff6f4d60499c103e80b570fc972/ManifestWiki/Manifest-Viz.png)
