@@ -14,3 +14,6 @@
 11. **Full Screen Control** - This control hides the Document Panel, allowing you to focus entirely on the visualization. Any actions you make (selecting nodes, etc.) will still be shown in the Document Panel when you toggle it back into view. For example, selecting a new map node will scroll the Document Panel to that node when you return from the full screen view.
 12. **Map Options** - This control features additional options mostly applicable to the map visualization. For example, it allows you to change the map tile imagery (to a black and white image, a satellite image, and so on), it allows you to load additional spatial data, and it allows you to turn off particular layers from the map (hiding lines on the map, and so on).
 13. **Visualization Elements** - Each visualization has its own user interface elements. The map visualization, for example, shows popups on the nodes you select that include some of the information available in the Document Panel.
+
+## Manifest Visualizations
+https://github.com/hock/Inventory/blob/3c50962fa7241ff6f4d60499c103e80b570fc972/ManifestWiki/Manifest-Viz.png
