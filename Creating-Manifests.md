@@ -10,11 +10,11 @@ Manifest is _not_ a supply chain management platform, and its users are not nece
 * Upstream and Downstream - Related to the idea of supplier tiers is the idea of upstream and downstream. If you imagine the supply chain _as_ a a chain, you could talk about the direction of movement within that chain from raw materials to finished goods and consumer purchased. Upstream refers to movement toward the raw materials of the supply chain, and downstream refers to movement toward retail and consumption. 
 
 ### Planning a Manifest
-We think that Manifest is better suited to telling -partial- supply chain stories, creators interested in documenting full supply chains look might begin by scoping the number of tiers they will follow, and then meticulously document a product's parts, the suppliers responsible for those parts, and the down through the successive subassemblies (and ultimately raw materials) that make up the chain.
+We think that Manifest is better suited to telling **partial** supply chain stories, creators interested in documenting full supply chains look might begin by scoping the number of tiers they will follow, and then meticulously document a product's parts, the suppliers responsible for those parts, and the down through the successive subassemblies (and ultimately raw materials) that make up the chain. For the rest of us, it makes sense to begin by reflecting on the goals for our project and how Manifest fits into those goals.
 
-Making your Manifest notes:
-What is the goal of your Manifest:
-What is the scope of your Manifest
+##### Manifest Pre-planning:
+* What is the goal of your Manifest:
+* What is the scope of your Manifest
 
 Still, the idea of having a complete representation of a supply chain or trade network remains. While
 
