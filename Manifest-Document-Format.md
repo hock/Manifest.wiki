@@ -13,4 +13,4 @@ Manifest is not only a visualization platform, it is a document format for descr
 7. Meta Info - Manifest documents can also contain meta information used by the Manifest web app (describing preferred styling and similar sorts of information).
 
 ### Other Considerations
-Special Measures - Manifest treats some measures differently. A measure for `starttime`, for examples, indicates when a node becomes relevant to the supply chain, and a measure for endtime indicates when it ceases to be relevant (a node can have a starttime without having an endtime).
+* Special Measures - Manifest treats some measures differently. A measure for `starttime`, for example, indicates when a node becomes relevant to the supply chain and a measure for `endtime` indicates when it ceases to be relevant (a node can have a `starttime` without having an `endtime`). This measure, given as a [Unix Time Stamp](https://www.unixtimestamp.com) will also be printed as a conventional date by the Manifest web app.
