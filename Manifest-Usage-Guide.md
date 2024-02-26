@@ -1,4 +1,6 @@
 ## Manifest Interface Overview
+This is an overview of the Manifest web app interface, describing the parts and associated functionality of various interface elements.
+
 ![](https://github.com/hock/Inventory/blob/7ceafe311bd354fb40fa5c9b89d163a4e2e68c3a/ManifestWiki/Manifest-Interface.png)
 
 1. **Manifest Bar** - Clicking on this allows you to access links to the collection of Manifests, information on creating Manifests, and other useful pages. It also allows you to browse (and load) a collection of sample Manifests, and to load your own Manifest by pasting a URL or uploading a Manifest Document file.
@@ -16,4 +18,6 @@
 13. **Visualization Elements** - Each visualization has its own user interface elements. The map visualization, for example, shows popups on the nodes you select that include some of the information available in the Document Panel.
 
 ## Manifest Visualizations
+Manifest currently supports a number of different visualizations for Manifest Documents, described below.
+
 ![](https://github.com/hock/Inventory/blob/7ceafe311bd354fb40fa5c9b89d163a4e2e68c3a/ManifestWiki/Manifest-Viz.png)
