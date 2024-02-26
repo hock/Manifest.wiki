@@ -6,5 +6,5 @@ The Manifest Wiki provides documentation for using Manifest, an investigative to
 
 There is also information for developers (collaborators, students, practitioners) interesting in contributing to the Manifest project, including:
 
-* A basic [getting started guide](https://github.com/hock/Manifest/wiki/8.-Getting-Started-Guide) for students and collaborators.
+* A basic [getting started guide](https://github.com/hock/Manifest/wiki/8.-Developer-Getting-Started-Guide) for students and collaborator development.
 * Some potential [project ideas for contributors](https://github.com/hock/Manifest/wiki/9.-Project-Ideas-for-Contributors).
