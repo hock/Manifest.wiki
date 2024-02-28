@@ -14,3 +14,5 @@ There is also information for scholars, students, and organizers interesting in 
 
 * A basic [getting started guide](https://github.com/hock/Manifest/wiki/8.-Developer-Getting-Started-Guide) for anyone interested in contributing to technical development.
 * Some potential [project ideas for contributors](https://github.com/hock/Manifest/wiki/9.-Project-Ideas-for-Developers).
+
+You can also contribute financially to the development of Manifest through our [Patreon](https://www.patreon.com/manifestsupplychains).
